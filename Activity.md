@@ -48,3 +48,8 @@ I started the development of RAIN on 05/17/2017. Initial code was committed on t
 1. Created log4js library to include a functionality to add a custom location of logs folder in a properties file.
 The location within the log4js.json file will be updated by the value that user provided within the log4j.properties
 file. 
+2. Modified the package.json (root/file) with module-alias so that the user don`t have to add '../../../'.
+3. Created a mod.js library and added all requires statement within this file. 
+4. Importing this file is mandatory in any script as it loads all the custom modules.
+5. First section and variable where user will be able to input the log location has been added to the properties file.
+6. File validation and passing this log folder value to the logger library will be handled by the log4j.js library.
