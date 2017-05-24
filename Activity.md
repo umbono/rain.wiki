@@ -42,3 +42,9 @@ I started the development of RAIN on 05/17/2017. Initial code was committed on t
 
              `|-utils`
 
+***
+
+**05/24/2017**
+1. Created log4js library to include a functionality to add a custom location of logs folder in a properties file.
+The location within the log4js.json file will be updated by the value that user provided within the log4j.properties
+file. 
