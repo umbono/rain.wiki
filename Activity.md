@@ -24,24 +24,11 @@ I started the development of RAIN on 05/17/2017. Initial code was committed on t
 
  `|--nodejs(Nodejs platform folder)`
 
- `|--properties`
-
-    `|--log4j.properties`
-
  `|--scripts`
 
     `|-- test.js(random code)`
 
- `|--src`
-
-    `|--com`
-
-       `|--rain`
-
-          `|--master`
-
-             `|-utils`
-
+ `|--rain.properties
 ***
 
 **05/24/2017**
@@ -53,3 +40,8 @@ file.
 4. Importing this file is mandatory in any script as it loads all the custom modules.
 5. First section and variable where user will be able to input the log location has been added to the properties file.
 6. File validation and passing this log folder value to the logger library will be handled by the log4j.js library.
+
+**05/27/2017**
+1. Remove PyClass modules from the code. I decided to make the rain the most simplest and coolest.
+2. Added constant class.
+3. Removed properties folder and log4j.properties file. Added rain.properties as a main project properties file.
