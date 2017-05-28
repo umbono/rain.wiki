@@ -1,1 +1,1 @@
-Welcome to the rain wiki!
+Rain is a simple infrastructure automation framework built on top of nodejs and bundled to assemble end to end infrastructure automation solutions.
